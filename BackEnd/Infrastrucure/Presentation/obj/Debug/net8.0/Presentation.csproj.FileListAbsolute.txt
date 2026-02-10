@@ -1,0 +1,17 @@
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\bin\Debug\net8.0\Presentation.deps.json
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\bin\Debug\net8.0\Presentation.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\bin\Debug\net8.0\Presentation.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\bin\Debug\net8.0\Services.Abstraction.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\bin\Debug\net8.0\Shared.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\bin\Debug\net8.0\Services.Abstraction.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\bin\Debug\net8.0\Shared.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presentation.csproj.AssemblyReference.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presentation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presentation.AssemblyInfoInputs.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presentation.AssemblyInfo.cs
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presentation.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presenta.BC777DBE.Up2Date
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presentation.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\refint\Presentation.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\Presentation.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Infrastrucure\Presentation\obj\Debug\net8.0\ref\Presentation.dll

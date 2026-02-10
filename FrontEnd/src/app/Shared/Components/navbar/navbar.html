@@ -1,0 +1,96 @@
+<nav class="fixed top-0 z-50 w-full bg-white border-b border-gray-200 shadow-sm">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex justify-between items-center h-16">
+
+   
+<!-- LEFT: Logo -->
+<div class="flex items-center gap-3">
+  <div class="h-10 w-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold">
+    M
+  </div>
+  <span class="text-lg font-semibold text-gray-800">
+    {{ role === 'Admin' ? 'Admin' : userName || 'MediCare' }}
+  </span>
+</div>
+
+
+
+      <!-- CENTER: Links -->
+      <ul class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+        <li *ngIf="isLoggedIn && role === 'Admin'">
+          <a routerLink="/admin/dashboard" class="hover:text-blue-600 transition">Dashboard</a>
+        </li>
+        <li *ngIf="isLoggedIn && role === 'Doctor'">
+          <a routerLink="/doctor-dashboard" class="hover:text-blue-600 transition">Dashboard</a>
+        </li>
+        <li>
+          <a routerLink="/home" class="hover:text-blue-600 transition">Home</a>
+        </li>
+        <li>
+          <a routerLink="/doctors" class="hover:text-blue-600 transition">Doctors</a>
+        </li>
+        <li *ngIf="isLoggedIn && role === 'Patient'">
+          <a routerLink="/Appointment" class="hover:text-blue-600 transition">Book Appointment</a>
+        </li>
+        <li *ngIf="isLoggedIn && role === 'Patient'">
+          <a routerLink="/MyAppointments" class="hover:text-blue-600 transition">My Appointments</a>
+        </li>
+      </ul>
+
+      <!-- RIGHT: Auth / User -->
+      <div class="flex items-center gap-3">
+        <!-- Guest buttons -->
+        <button *ngIf="!isLoggedIn" routerLink="/login" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded transition">
+          Login
+        </button>
+        <button *ngIf="!isLoggedIn" routerLink="/register" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded transition">
+          Register
+        </button>
+        <!-- Logged in -->
+        <button *ngIf="isLoggedIn" (click)="logOut()" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded transition">
+          Logout
+        </button>
+
+        <!-- Mobile Menu Button -->
+           <button class="md:hidden text-gray-600 hover:text-gray-800 ml-2" (click)="toggleSidebar()">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div
+  *ngIf="role === 'Admin' && isSidebarOpen"
+  class="fixed inset-0 bg-black bg-opacity-10 z-40 md:hidden"
+  (click)="toggleSidebar()"
+></div>
+
+<aside
+  *ngIf="role === 'Admin' && isSidebarOpen"
+  class="fixed top-16 right-0 w-64 h-full bg-white shadow-md p-6 z-50 md:hidden"
+>
+  <a routerLink="/admin/dashboard" class="block py-2 px-3 hover:bg-blue-50" (click)="toggleSidebar()">Dashboard</a>
+  <a routerLink="/admin/doctors" class="block py-2 px-3 hover:bg-indigo-50" (click)="toggleSidebar()">Doctors</a>
+  <a routerLink="/admin/departments" class="block py-2 px-3 hover:bg-emerald-50" (click)="toggleSidebar()">Departments</a>
+  <a routerLink="/admin/appointments" class="block py-2 px-3 hover:bg-purple-50" (click)="toggleSidebar()">Appointments</a>
+</aside>
+
+
+<div
+  *ngIf="role === 'Patient' && isSidebarOpen"
+  class="fixed inset-0 bg-black bg-opacity-10 z-40 md:hidden"
+  (click)="toggleSidebar()"
+></div>
+
+<aside
+  *ngIf="role === 'Patient' && isSidebarOpen"
+  class="fixed top-16 right-0 w-64 h-full bg-white shadow-md p-6 z-50 md:hidden"
+>
+  <a routerLink="/home" class="block py-2 px-3 hover:bg-blue-50" (click)="toggleSidebar()">Home</a>
+  <a routerLink="/doctors" class="block py-2 px-3 hover:bg-blue-50" (click)="toggleSidebar()">Doctors</a>
+  <a routerLink="/Appointment" class="block py-2 px-3 hover:bg-blue-50" (click)="toggleSidebar()">Book Appointment</a>
+  <a routerLink="/MyAppointments" class="block py-2 px-3 hover:bg-blue-50" (click)="toggleSidebar()">My Appointments</a>
+</aside>

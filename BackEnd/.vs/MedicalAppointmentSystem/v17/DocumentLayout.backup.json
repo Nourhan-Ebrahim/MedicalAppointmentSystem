@@ -1,0 +1,788 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\implementations\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presentation\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presentation\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presentation\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\mappingprofiles\\adminprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\mappingprofiles\\adminprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\implementations\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\implementations\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\dtos\\adminmodule\\doctorcreateresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\adminmodule\\doctorcreateresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\contracts\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\contracts\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\dtos\\doctorresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\doctorresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\dtos\\adminmodule\\doctorswithstatsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\adminmodule\\doctorswithstatsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\dtos\\adminmodule\\doctorupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\adminmodule\\doctorupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presistence\\data\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\patientappointmentspecificationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\patientappointmentspecificationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\specifications\\appointmentspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\specifications\\appointmentspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\doctorspecificationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\doctorspecificationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presentation\\controllers\\doctoradmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\doctoradmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\implementations\\servicemanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\servicemanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\implementations\\doctorappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\doctorappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presistence\\identity\\identityapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\identity\\identityapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260210100459_AddFK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastrucure\\Presistence\\Data\\Migrations\\20260210100459_AddFK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260210100013_AddFK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastrucure\\Presistence\\Data\\Migrations\\20260210100013_AddFK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\specifications\\doctorschedulespecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\specifications\\doctorschedulespecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\specifications\\doctorspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\specifications\\doctorspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\dtos\\appointmentsmodule\\clientappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\appointmentsmodule\\clientappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\implementations\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\dtos\\departmentmodule\\departmentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\departmentmodule\\departmentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\mappingprofiles\\appointmentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\mappingprofiles\\appointmentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370D19BE-DAFB-4FC7-967B-EDA0264251DE}|Core\\Domain\\Domain.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\domain\\exceptions\\departmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{370D19BE-DAFB-4FC7-967B-EDA0264251DE}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\exceptions\\departmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\contracts\\iservicemanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\contracts\\iservicemanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\contracts\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\contracts\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\contracts\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\contracts\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\contracts\\idoctorappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\contracts\\idoctorappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presentation\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B39FDAE-C0AD-4A8B-814F-E8E57E1E7E80}|Infrastrucure\\Presentation\\Presentation.csproj|solutionrelative:infrastrucure\\presentation\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370D19BE-DAFB-4FC7-967B-EDA0264251DE}|Core\\Domain\\Domain.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\domain\\exceptions\\appointmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{370D19BE-DAFB-4FC7-967B-EDA0264251DE}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\exceptions\\appointmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\contracts\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\contracts\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services\\implementations\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52DB024C-D599-4034-982C-D0DFB83A3933}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\implementations\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370D19BE-DAFB-4FC7-967B-EDA0264251DE}|Core\\Domain\\Domain.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\domain\\entities\\doctormodule\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{370D19BE-DAFB-4FC7-967B-EDA0264251DE}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\doctormodule\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3569BC-12CC-4A71-A6E3-70BB64A45E99}|MedicalAppointmentSystem.API\\MedicalAppointmentSystem.API.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\medicalappointmentsystem.api\\extensions\\coreservicesextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3569BC-12CC-4A71-A6E3-70BB64A45E99}|MedicalAppointmentSystem.API\\MedicalAppointmentSystem.API.csproj|solutionrelative:medicalappointmentsystem.api\\extensions\\coreservicesextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3569BC-12CC-4A71-A6E3-70BB64A45E99}|MedicalAppointmentSystem.API\\MedicalAppointmentSystem.API.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\medicalappointmentsystem.api\\extensions\\webapplicationextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A3569BC-12CC-4A71-A6E3-70BB64A45E99}|MedicalAppointmentSystem.API\\MedicalAppointmentSystem.API.csproj|solutionrelative:medicalappointmentsystem.api\\extensions\\webapplicationextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\contracts\\iattachmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\contracts\\iattachmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\core\\services.abstraction\\services.abstraction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57F85C4C-8068-4F2B-8445-F344E8552A08}|Core\\Services.Abstraction\\Services.Abstraction.csproj|solutionrelative:core\\services.abstraction\\services.abstraction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\shared\\dtos\\appointmentsmodule\\createappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C55BF12-E887-405A-B6F5-D5B863060870}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\appointmentsmodule\\createappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presistence\\data\\migrations\\20260205125024_addcolumntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\migrations\\20260205125024_addcolumntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presistence\\data\\migrations\\20260207122727_addimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\migrations\\20260207122727_addimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|d:\\course\\back-end\\asp.net core api\\medicalappointmentsystem\\infrastrucure\\presistence\\data\\migrations\\20260208130918_addcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD0E13DD-0B9C-4654-9A96-CE7CB8222DBA}|Infrastrucure\\Presistence\\Presistence.csproj|solutionrelative:infrastrucure\\presistence\\data\\migrations\\20260208130918_addcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PatientAppointmentSpecificationParameters.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\PatientAppointmentSpecificationParameters.cs",
+              "RelativeDocumentMoniker": "Shared\\PatientAppointmentSpecificationParameters.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\PatientAppointmentSpecificationParameters.cs",
+              "RelativeToolTip": "Shared\\PatientAppointmentSpecificationParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T10:59:11.95Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\DepartmentService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\DepartmentService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\DepartmentService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAEUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:17:54.346Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\AdminService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\AdminService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\AdminService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\AdminService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:20:55.125Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DoctorResultDto.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\DoctorResultDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\DoctorResultDto.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\DoctorResultDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\DoctorResultDto.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:26:58.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAWwBIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T09:59:56.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\AuthenticationService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\AuthenticationService.cs*",
+              "RelativeToolTip": "Core\\Services\\Implementations\\AuthenticationService.cs*",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T09:38:38.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminProfile.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\MappingProfiles\\AdminProfile.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\MappingProfiles\\AdminProfile.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\MappingProfiles\\AdminProfile.cs",
+              "RelativeToolTip": "Core\\Services\\MappingProfiles\\AdminProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T14:37:35.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:59:34.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\AppointmentController.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:57:14.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DoctorUpdateDto.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AdminModule\\DoctorUpdateDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\AdminModule\\DoctorUpdateDto.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AdminModule\\DoctorUpdateDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\AdminModule\\DoctorUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T13:57:03.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\AppointmentService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\AppointmentService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\AppointmentService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAALIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:23:19.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoctorCreateResultDto.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AdminModule\\DoctorCreateResultDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\AdminModule\\DoctorCreateResultDto.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AdminModule\\DoctorCreateResultDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\AdminModule\\DoctorCreateResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:45:13.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IAdminService.cs",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Contracts\\IAdminService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IAdminService.cs",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Contracts\\IAdminService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:58:36.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DoctorsWithStatsDto.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AdminModule\\DoctorsWithStatsDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\AdminModule\\DoctorsWithStatsDto.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AdminModule\\DoctorsWithStatsDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\AdminModule\\DoctorsWithStatsDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAvwA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:37:51.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataSeeding.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\DataSeeding.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\DataSeeding.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\DataSeeding.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\DataSeeding.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAswFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T09:24:46.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DoctorSpecificationParameters.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\DoctorSpecificationParameters.cs",
+              "RelativeDocumentMoniker": "Shared\\DoctorSpecificationParameters.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\DoctorSpecificationParameters.cs",
+              "RelativeToolTip": "Shared\\DoctorSpecificationParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T10:24:55.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppointmentSpecification.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Specifications\\AppointmentSpecification.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Specifications\\AppointmentSpecification.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Specifications\\AppointmentSpecification.cs",
+              "RelativeToolTip": "Core\\Services\\Specifications\\AppointmentSpecification.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:02:53.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DoctorAdminController.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\DoctorAdminController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\DoctorAdminController.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\DoctorAdminController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\DoctorAdminController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:10:55.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260210100459_AddFK.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260210100459_AddFK.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Migrations\\20260210100459_AddFK.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260210100459_AddFK.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Migrations\\20260210100459_AddFK.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAswFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T10:04:59.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServiceManger.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\ServiceManger.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\ServiceManger.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\ServiceManger.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\ServiceManger.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAACcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:10:27.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IdentityApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Identity\\IdentityApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Identity\\IdentityApplicationDbContext.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Identity\\IdentityApplicationDbContext.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Identity\\IdentityApplicationDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:45:29.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DoctorAppointmentService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\DoctorAppointmentService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\DoctorAppointmentService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\DoctorAppointmentService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\DoctorAppointmentService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAABcAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:00:51.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260210100013_AddFK.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260210100013_AddFK.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Migrations\\20260210100013_AddFK.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260210100013_AddFK.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Migrations\\20260210100013_AddFK.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAswFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T10:00:13.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DoctorSpecification.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Specifications\\DoctorSpecification.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Specifications\\DoctorSpecification.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Specifications\\DoctorSpecification.cs",
+              "RelativeToolTip": "Core\\Services\\Specifications\\DoctorSpecification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:17:48.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DoctorScheduleSpecification.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Specifications\\DoctorScheduleSpecification.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Specifications\\DoctorScheduleSpecification.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Specifications\\DoctorScheduleSpecification.cs",
+              "RelativeToolTip": "Core\\Services\\Specifications\\DoctorScheduleSpecification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:29:42.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClientAppointmentDto.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AppointmentsModule\\ClientAppointmentDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\AppointmentsModule\\ClientAppointmentDto.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AppointmentsModule\\ClientAppointmentDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\AppointmentsModule\\ClientAppointmentDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:20:36.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DepartmentCreateDto.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\DepartmentModule\\DepartmentCreateDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\DepartmentModule\\DepartmentCreateDto.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\DepartmentModule\\DepartmentCreateDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\DepartmentModule\\DepartmentCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:15:28.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AppointmentProfile.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\MappingProfiles\\AppointmentProfile.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\MappingProfiles\\AppointmentProfile.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\MappingProfiles\\AppointmentProfile.cs",
+              "RelativeToolTip": "Core\\Services\\MappingProfiles\\AppointmentProfile.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBMAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:34:30.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DepartmentNotFoundException.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Domain\\Exceptions\\DepartmentNotFoundException.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Exceptions\\DepartmentNotFoundException.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Domain\\Exceptions\\DepartmentNotFoundException.cs",
+              "RelativeToolTip": "Core\\Domain\\Exceptions\\DepartmentNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T14:44:42.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IDoctorService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IDoctorService.cs",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Contracts\\IDoctorService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IDoctorService.cs",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Contracts\\IDoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:25:28.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IServiceManger.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IServiceManger.cs",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Contracts\\IServiceManger.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IServiceManger.cs",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Contracts\\IServiceManger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:46:26.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Contracts\\IDepartmentService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IDepartmentService.cs",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Contracts\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:12:13.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IDoctorAppointmentService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IDoctorAppointmentService.cs",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Contracts\\IDoctorAppointmentService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IDoctorAppointmentService.cs",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Contracts\\IDoctorAppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T10:21:47.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presentation\\Controllers\\DoctorsController.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presentation\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "Infrastrucure\\Presentation\\Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:46:18.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AppointmentNotFoundException.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Domain\\Exceptions\\AppointmentNotFoundException.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Exceptions\\AppointmentNotFoundException.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Domain\\Exceptions\\AppointmentNotFoundException.cs",
+              "RelativeToolTip": "Core\\Domain\\Exceptions\\AppointmentNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:40:46.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IAppointmentService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IAppointmentService.cs",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Contracts\\IAppointmentService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IAppointmentService.cs",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Contracts\\IAppointmentService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T14:22:07.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\DoctorService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Implementations\\DoctorService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services\\Implementations\\DoctorService.cs",
+              "RelativeToolTip": "Core\\Services\\Implementations\\DoctorService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAMwBMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:24:54.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20260208130918_AddColumn.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260208130918_AddColumn.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Migrations\\20260208130918_AddColumn.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260208130918_AddColumn.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Migrations\\20260208130918_AddColumn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T13:09:18.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Domain\\Entities\\DoctorModule\\Doctor.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\DoctorModule\\Doctor.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Domain\\Entities\\DoctorModule\\Doctor.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\DoctorModule\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAWwA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:18:45.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "WebApplicationExtention.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\MedicalAppointmentSystem.API\\Extensions\\WebApplicationExtention.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem.API\\Extensions\\WebApplicationExtention.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\MedicalAppointmentSystem.API\\Extensions\\WebApplicationExtention.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem.API\\Extensions\\WebApplicationExtention.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:35:33.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260207122727_AddImage.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260207122727_AddImage.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Migrations\\20260207122727_AddImage.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260207122727_AddImage.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Migrations\\20260207122727_AddImage.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:27:27.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CoreServicesExtensions.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\MedicalAppointmentSystem.API\\Extensions\\CoreServicesExtensions.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem.API\\Extensions\\CoreServicesExtensions.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\MedicalAppointmentSystem.API\\Extensions\\CoreServicesExtensions.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem.API\\Extensions\\CoreServicesExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:07:27.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IAttachmentService.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IAttachmentService.cs",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Contracts\\IAttachmentService.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Contracts\\IAttachmentService.cs",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Contracts\\IAttachmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T11:14:48.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Services.Abstraction.csproj",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Services.Abstraction.csproj",
+              "RelativeDocumentMoniker": "Core\\Services.Abstraction\\Services.Abstraction.csproj",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Core\\Services.Abstraction\\Services.Abstraction.csproj",
+              "RelativeToolTip": "Core\\Services.Abstraction\\Services.Abstraction.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T11:14:35.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateAppointment.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AppointmentsModule\\CreateAppointment.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\AppointmentsModule\\CreateAppointment.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Shared\\Dtos\\AppointmentsModule\\CreateAppointment.cs",
+              "RelativeToolTip": "Shared\\Dtos\\AppointmentsModule\\CreateAppointment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:49:16.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20260205125024_AddColumnTime.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260205125024_AddColumnTime.cs",
+              "RelativeDocumentMoniker": "Infrastrucure\\Presistence\\Data\\Migrations\\20260205125024_AddColumnTime.cs",
+              "ToolTip": "D:\\Course\\Back-End\\ASP.NET Core API\\MedicalAppointmentSystem\\Infrastrucure\\Presistence\\Data\\Migrations\\20260205125024_AddColumnTime.cs",
+              "RelativeToolTip": "Infrastrucure\\Presistence\\Data\\Migrations\\20260205125024_AddColumnTime.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:50:24.36Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

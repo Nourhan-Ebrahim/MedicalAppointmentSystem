@@ -1,0 +1,15 @@
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\bin\Debug\net8.0\Domain.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\bin\Debug\net8.0\Shared.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\bin\Debug\net8.0\Shared.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.csproj.Up2Date
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Domain\obj\Debug\net8.0\ref\Domain.dll

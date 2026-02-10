@@ -1,0 +1,22 @@
+wwwroot\images\doctors\my pic.jpg
+wwwroot\images\doctors\staff-1.jpg
+wwwroot\images\doctors\staff-10.jpg
+wwwroot\images\doctors\staff-11.jpg
+wwwroot\images\doctors\staff-12.jpg
+wwwroot\images\doctors\staff-13.jpg
+wwwroot\images\doctors\staff-14.jpg
+wwwroot\images\doctors\staff-15.jpg
+wwwroot\images\doctors\staff-16.jpg
+wwwroot\images\doctors\staff-17.jpg
+wwwroot\images\doctors\staff-18.jpg
+wwwroot\images\doctors\staff-19.jpg
+wwwroot\images\doctors\staff-2.jpg
+wwwroot\images\doctors\staff-20.jpg
+wwwroot\images\doctors\staff-3.jpg
+wwwroot\images\doctors\staff-4.jpg
+wwwroot\images\doctors\staff-5.jpg
+wwwroot\images\doctors\staff-6.jpg
+wwwroot\images\doctors\staff-7.jpg
+wwwroot\images\doctors\staff-8.jpg
+wwwroot\images\doctors\staff-9.jpg
+wwwroot\images\e840d7b2-35f3-4282-9f83-e8988ce70bd7-my pic.jpg

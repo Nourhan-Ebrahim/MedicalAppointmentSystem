@@ -1,0 +1,48 @@
+<div class="p-6 bg-gray-50 min-h-screen">
+
+  <!-- ================= Stats Grid ================= -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+
+    <!-- Total Doctors -->
+    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+      <h2 class="text-gray-500 flex items-center gap-2">
+        <i class="fa-solid fa-user-doctor text-blue-600"></i> Total Doctors
+      </h2>
+      <p class="text-3xl font-bold mt-2">{{totalDoctors()}}</p>
+    </div>
+
+    <!-- Appointments Today -->
+    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+      <h2 class="text-gray-500 flex items-center gap-2">
+        <i class="fa-solid fa-calendar-day text-indigo-600"></i> Appointments Today
+      </h2>
+      <p class="text-3xl font-bold mt-2">{{appointmentsToday()}}</p>
+    </div>
+
+    <!-- Total Patients -->
+    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+      <h2 class="text-gray-500 flex items-center gap-2">
+        <i class="fa-solid fa-user text-green-600"></i> Total Patients
+      </h2>
+      <p class="text-3xl font-bold mt-2">{{totalPatients()}}</p>
+    </div>
+
+    <!-- Departments -->
+    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+      <h2 class="text-gray-500 flex items-center gap-2">
+        <i class="fa-solid fa-hospital text-amber-600"></i> Departments
+      </h2>
+      <p class="text-3xl font-bold mt-2">{{totalDepartments()}}</p>
+    </div>
+
+  </div>
+
+  <!-- ================= Appointments Chart ================= -->
+  <div class="bg-white p-6 rounded-lg shadow mb-6">
+    <h2 class="text-gray-700 text-xl font-semibold mb-4">Appointments Overview</h2>
+    <canvas id="appointmentsChart" class="w-full h-64"></canvas>
+  </div>
+
+ 
+
+</div>

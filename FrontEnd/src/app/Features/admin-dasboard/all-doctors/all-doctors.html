@@ -1,0 +1,174 @@
+
+
+ 
+ 
+
+      <!-- ================= Doctors Table ================= -->
+      <div class="bg-white rounded shadow p-6 ">
+    <div class="flex gap-8 justify-between">
+            <h3 class="text-xl font-bold mb-4">
+          <i class="fa-solid fa-user-doctor text-blue-600 mr-2"></i>
+          All Doctors
+        </h3>
+          <button
+    (click)="toggleForm()"
+    class="w-50 bg-blue-600 text-white mb-5 py-2 rounded hover:bg-blue-500">
+    <i class="fa-solid fa-user-doctor mr-2"></i>
+    Add Doctor
+  </button>
+    </div>
+
+        <table class="w-full">
+          <thead>
+            <tr class="bg-gray-100">
+              <th class="p-3 text-left">Photo</th>
+              <th class="p-3 text-left">Name</th>
+              <th class="p-3 text-left">Department</th>
+              <th class="p-3 text-left">Price</th>
+              <th class="p-3 text-left">Status</th>
+              <th class="p-3 text-left">Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            @for (doctor of dataList(); track doctor.id) {
+            <tr class="hover:bg-blue-50">
+
+             <td class="p-3">
+<img [src]="doctor.imageUrl" class="h-12 w-12 rounded-full object-cover object-top">
+
+</td>
+
+              <td class="p-3">{{ doctor.fullName }}</td>
+              <td class="p-3">{{ doctor.departmentName }}</td>
+              <td class="p-3">{{ doctor.price }} EGP</td>
+
+              <td class="p-3">
+                <span
+                  class="px-3 py-1 rounded-full text-sm"
+                  [ngClass]="doctor.status === 'Available'
+                    ? 'bg-green-100 text-green-700'
+                    : 'bg-red-100 text-red-700'">
+                  {{ doctor.status }}
+                </span>
+              </td>
+
+              <td class="p-3 space-x-2">
+                <button
+                  (click)="openEditModal(doctor)"
+                  class="bg-yellow-500 text-white px-3 py-1 rounded hover:bg-yellow-400">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button
+                  (click)="Delete(doctor.id)"
+                  class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-500">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+              </td>
+            </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+
+
+
+
+<!-- ================= ADD DOCTOR MODAL ================= -->
+<div
+  *ngIf="showForm()"
+  class="fixed inset-0 bg-black/40 flex items-center justify-center z-50">
+
+  <div class="bg-white w-full max-w-lg rounded shadow p-6">
+
+    <h2 class="text-xl font-bold mb-4">
+      <i class="fa-solid fa-user-doctor text-blue-600 mr-2"></i>
+      Add Doctor
+    </h2>
+
+    <form [formGroup]="doctorForm" (ngSubmit)="AddDoctor()" class="space-y-4">
+
+      <input formControlName="fullName" placeholder="Full Name" class="w-full border p-2 rounded">
+      <textarea formControlName="bio" placeholder="Bio" class="w-full border p-2 rounded"></textarea>
+
+      <select formControlName="departmentId" class="w-full border p-2 rounded">
+        <option [ngValue]="null">Select Department</option>
+        <option *ngFor="let dep of departments" [value]="dep.id">
+          {{ dep.name }}
+        </option>
+      </select>
+
+      <input formControlName="location" placeholder="Location" class="w-full border p-2 rounded">
+      <input type="number" formControlName="price" placeholder="Price" class="w-full border p-2 rounded">
+      <input type="number" formControlName="yearsOfExperience" placeholder="Years Of Experience" class="w-full border p-2 rounded">
+
+      <input type="file" (change)="onFileSelected($event)">
+
+      <img *ngIf="previewImage" [src]="previewImage" class="h-20 w-20 rounded-full">
+
+      <div class="flex justify-end gap-3">
+        <button type="button" (click)="toggleForm()" class="bg-gray-300 px-4 py-1 rounded">
+          Cancel
+        </button>
+        <button type="submit" class="bg-blue-600 text-white px-4 py-1 rounded">
+          Save
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<!-- ================= EDIT DOCTOR MODAL ================= -->
+<div
+  *ngIf="showEditForm"
+  class="fixed inset-0 bg-black/40 flex items-center justify-center z-50">
+
+  <div class="bg-white w-full max-w-lg rounded shadow p-6">
+
+    <h2 class="text-xl font-bold mb-4">
+      <i class="fa-solid fa-pen text-yellow-600 mr-2"></i>
+      Edit Doctor
+    </h2>
+
+    <form [formGroup]="editDoctorForm" (ngSubmit)="UpdateDoctor()" class="space-y-4">
+
+      <input formControlName="fullName" class="w-full border p-2 rounded">
+      <textarea formControlName="bio" class="w-full border p-2 rounded"></textarea>
+
+      <select formControlName="departmentId" class="w-full border p-2 rounded">
+        <option *ngFor="let dep of departments" [value]="dep.id">
+          {{ dep.name }}
+        </option>
+      </select>
+
+      <input formControlName="location" class="w-full border p-2 rounded">
+      <input type="number" formControlName="price" class="w-full border p-2 rounded">
+      <input type="number" formControlName="yearsOfExperience" class="w-full border p-2 rounded">
+
+      <input type="file" (change)="onEditImageSelected($event)">
+      <img *ngIf="editPreviewImage" [src]="editPreviewImage" class="h-20 w-20 rounded-full">
+
+      <div class="flex justify-end gap-3">
+        <button type="button" (click)="closeEditModal()" class="bg-gray-300 px-4 py-1 rounded">
+          Cancel
+        </button>
+        <button type="submit" class="bg-yellow-500 text-white px-4 py-1 rounded">
+          Update
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+

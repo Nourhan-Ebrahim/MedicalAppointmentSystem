@@ -1,0 +1,31 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+.main-color {
+    @apply font-semibold bg-[#175cdd] px-[30px] rounded-3xl text-white py-[12px] cursor-pointer hover:bg-blue-950 transform;
+}
+.doctor-card{
+    @apply rounded-[15px] bg-[#ffff] p-[25px] h-full transition-all duration-300 ease-in-out
+text-center shadow-[0_5px_20px_rgba(60,64,73,0.1)] hover:-translate-y-[10px]
+}
+.toast-success {
+  background-color: #2563eb !important; /* أزرق */
+  color: #fff !important;
+}
+
+.toast-error {
+  background-color: #dc2626 !important; /* أحمر */
+}
+
+.toast-info {
+  background-color: #0ea5e9 !important;
+}
+
+.toast-warning {
+  background-color: #f59e0b !important;
+}

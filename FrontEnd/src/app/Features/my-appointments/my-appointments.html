@@ -1,0 +1,53 @@
+<section class="bg-gray-50 pt-24 pb-12">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Page Title -->
+    <div class="text-center mb-8">
+      <h1 class="text-3xl font-bold text-gray-800">My Appointments</h1>
+      <p class="text-gray-600 mt-2 max-w-2xl mx-auto">
+        View all your upcoming and past appointments with details about the doctor and department.
+      </p>
+    </div>
+
+    <!-- Appointments Table -->
+    <div class="overflow-x-auto bg-white shadow rounded-lg">
+      <table class="min-w-[600px] w-full divide-y divide-gray-200">
+        <thead class="bg-blue-600">
+          <tr>
+            <th class="px-6 py-3 text-left text-sm font-semibold text-white">Doctor Name</th>
+            <th class="px-6 py-3 text-left text-sm font-semibold text-white">Date & Time</th>
+            <th class="px-6 py-3 text-left text-sm font-semibold text-white">Department</th>
+            <th class="px-6 py-3 text-left text-sm font-semibold text-white">Status</th>
+            <th class="px-6 py-3 text-left text-sm font-semibold text-white">Actions</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+        @for (item of dataList(); track $index) {
+            <tr class="hover:bg-gray-50">
+            <td class="px-6 py-4 text-gray-700 font-medium">{{item.doctorName}}</td>
+            <td class="px-6 py-4 text-gray-700">{{ item.date | date:'dd MMM yyyy' }} at {{ item.time }}</td>
+            <td class="px-6 py-4 text-gray-700">{{item.departmentName}}</td>
+            <td class="px-6 py-4 text-gray-700">
+              <span
+                class="px-2 py-1 rounded-full text-xs font-semibold"
+                [ngClass]="{
+                  'bg-green-100 text-green-800': item.status === 'Pending',
+                  'bg-blue-100 text-blue-800': item.status === 'Confirmed',
+                  'bg-red-100 text-red-800': item.status === 'Cancelled'
+                }">
+                {{ item.status }}
+              </span>
+            </td>
+            <td class="px-6 py-4 flex gap-2 items-center">
+              <button *ngIf="item.status !== 'Cancelled'" (click)="Cancel(item.id)" class="bg-red-600 text-white text-sm px-3 py-2 rounded-md hover:bg-red-500 transition">
+                Cancel
+              </button>
+            </td>
+          </tr>
+        }
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>

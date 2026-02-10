@@ -1,0 +1,52 @@
+<section class="bg-blue-50 pt-24 pb-12">
+  <div class="max-w-2xl mx-auto">
+    <form [formGroup]="BookForm" (ngSubmit)="bookAppointment()" class="bg-white p-8 rounded-lg shadow-sm space-y-6">
+
+      <!-- Title -->
+      <div class="text-center mb-8">
+        <h1 class="text-3xl font-bold text-gray-800 mb-3">Book Appointment</h1>
+        <p class="text-gray-600">
+          Choose your department, doctor, date and available time.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Department -->
+        <select formControlName="departmentId" class="border rounded-lg px-3 py-2 w-full">
+          <option value="" selected disabled>Select Department</option>
+          <option *ngFor="let dept of departments()" [value]="dept.id">{{ dept.name }}</option>
+        </select>
+
+        <!-- Doctor -->
+        <select formControlName="doctorId" class="border rounded-lg px-3 py-2 w-full">
+          <option value="" selected disabled>Select Doctor</option>
+          <option *ngFor="let doc of doctors()" [value]="doc.id">{{ doc.fullName }}</option>
+        </select>
+
+        <!-- Date -->
+        <input type="date" formControlName="date" class="border rounded-lg px-3 py-2 w-full" />
+
+        <!-- Time Slot -->
+     
+<select formControlName="time" class="border rounded-lg px-3 py-2 w-full" >
+     <option value="" selected disabled>Select Time</option>
+  <option *ngFor="let t of appointments()" [value]="t.time">{{t.time}}</option>
+</select>
+      </div>
+
+      <!-- Notes -->
+      <textarea formControlName="additionalNotes" rows="4" placeholder="Additional notes (optional)"
+                class="border rounded-lg px-3 py-2 w-full"></textarea>
+
+      <!-- Submit -->
+    <button type="submit"
+        class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-500 transition disabled:opacity-50"
+        [disabled]="BookForm.invalid">
+  Confirm Appointment
+</button>
+
+
+    </form>
+  </div>
+</section>

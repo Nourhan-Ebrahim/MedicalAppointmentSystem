@@ -1,0 +1,15 @@
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.deps.json
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\bin\Debug\net8.0\Shared.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\bin\Debug\net8.0\Shared.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.AssemblyReference.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfoInputs.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfo.cs
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.4D1A1826.Up2Date
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\refint\Services.Abstraction.dll
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.pdb
+D:\Course\Back-End\ASP.NET Core API\MedicalAppointmentSystem\Core\Services.Abstraction\obj\Debug\net8.0\ref\Services.Abstraction.dll
